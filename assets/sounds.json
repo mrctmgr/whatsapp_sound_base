@@ -1,0 +1,6 @@
+[
+  {"id": "zil", "title": "Örnek Zil", "category": "Efekt", "asset": "assets/sounds/ornek_zil.mp3", "tags": ["zil", "bildirim"]},
+  {"id": "dramatik", "title": "Dramatik An", "category": "Dram", "asset": "assets/sounds/ornek_dramatik.mp3", "tags": ["dram", "gerilim"]},
+  {"id": "alkis", "title": "Alkış", "category": "Efekt", "asset": "assets/sounds/ornek_alkis.mp3", "tags": ["alkış", "tebrik"]},
+  {"id": "komik", "title": "Komik Titreşim", "category": "Komik", "asset": "assets/sounds/ornek_komik.mp3", "tags": ["komik", "eğlence"]}
+]
